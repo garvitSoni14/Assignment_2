@@ -1,0 +1,43 @@
+.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem;
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, #0b1323, #090d17 70%);
+  color: #00ff99;
+  font-family: 'Courier New', Courier, monospace;
+  text-shadow: 0 0 4px #00ff99, 0 0 10px #00ff99;
+}
+
+.hud {
+  display: flex;
+  justify-content: space-between;
+  width: 90%;
+  max-width: 1600px;
+  padding: 0.5rem 1rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  border: 1px solid rgba(0,255,153,0.3);
+  border-radius: 8px;
+  margin: 0.5rem 0;
+  background: rgba(0,0,0,0.25);
+}
+
+.hud.top {
+  margin-bottom: 1rem;
+}
+
+.hud.bottom {
+  margin-top: 1rem;
+}
+
+.status, .control {
+  flex: 1;
+  text-align: center;
+}
+
+.grid-wrapper {
+  width: 90vw;
+  max-width: 1600px;
+}

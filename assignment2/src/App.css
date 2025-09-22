@@ -1,0 +1,18 @@
+/* App shell */
+#root {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+}
+
+.app-root {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 1.25rem;
+  text-align: center;
+}
+
+.stage {
+  display: grid;
+  place-items: center;
+}
